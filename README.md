@@ -298,16 +298,16 @@ public class DemoApplication {
 
 ## Output:
 
-# POST /students/data
+### POST /students/data
 
 <img width="1357" height="680" alt="image" src="https://github.com/user-attachments/assets/3fcdaa78-5e00-444d-aeb5-584850af55aa" />
 
 
-# GET /students
+### GET /students
 
 <img width="1362" height="693" alt="image" src="https://github.com/user-attachments/assets/fef58cc8-22f2-45da-b6c5-5891437cd437" />
 
-# GET /students/:id
+### GET /students/:id
 
 <img width="1362" height="693" alt="image" src="https://github.com/user-attachments/assets/ada11012-b31f-499d-a73f-6dac8f497978" />
 
@@ -315,7 +315,7 @@ public class DemoApplication {
 
 <img width="1362" height="692" alt="image" src="https://github.com/user-attachments/assets/04b23841-82a1-4f2c-b207-1a84c0ff8a3f" />
 
-# DELETE /students/:id
+### DELETE /students/:id
 
 <img width="1352" height="672" alt="image" src="https://github.com/user-attachments/assets/85430196-be74-4048-97eb-09b92d17c606" />
 
