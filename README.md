@@ -311,7 +311,7 @@ public class DemoApplication {
 
 <img width="1362" height="693" alt="image" src="https://github.com/user-attachments/assets/ada11012-b31f-499d-a73f-6dac8f497978" />
 
-# PUT /students/:id
+### PUT /students/:id
 
 <img width="1362" height="692" alt="image" src="https://github.com/user-attachments/assets/04b23841-82a1-4f2c-b207-1a84c0ff8a3f" />
 
