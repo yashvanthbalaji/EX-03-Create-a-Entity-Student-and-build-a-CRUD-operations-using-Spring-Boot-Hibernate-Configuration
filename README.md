@@ -11,84 +11,45 @@ To develop a Spring Boot application that performs **CRUD (Create, Read, Update,
 
 ## ALGORITHM
 
-### Step 1: Create a Spring Boot Project
+ 1\. Start the process.
 
-Create a new Spring Boot project using **Spring Initializr**.
+2\. Create a new Spring Boot project using IntelliJ IDEA or Spring Initializr.
 
-Add the following dependencies:
+3\. Add the required dependencies: Spring Web, Spring Data JPA, H2 Database or MySQL Driver, and Spring Boot DevTools.
 
-* Spring Web
-* Spring Data JPA
-* H2 Database
-* Spring Boot DevTools
+4\. Open the `application.properties` file and configure the database connection details.
 
-### Step 2: Configure the Database
+5\. Enable Hibernate automatic table creation or updating using `spring.jpa.hibernate.ddl-auto=update`.
 
-Configure the database connection in `application.properties`.
+6\. Create a `Student` entity class and annotate it with `@Entity`.
 
-Define the H2 database URL, driver class, username, and password.
+7\. Define the student fields such as `id`, `name`, `department`, and `age`.
 
-Enable Hibernate automatic Data Definition Language (DDL) using:
+8\. Use `@Id` and `@GeneratedValue` annotations to define the primary key.
 
-```properties
-spring.jpa.hibernate.ddl-auto=update
-```
+9\. Create a `StudentRepository` interface and extend `JpaRepository<Student, Long>` to perform CRUD operations.
 
-Enable the H2 database console for viewing and managing the database.
+10\. Create a `StudentController` class and annotate it with `@RestController`.
 
-### Step 3: Create the Student Entity Class
+11\. Map the controller to the `/students` endpoint using `@RequestMapping`.
 
-Create a `Student` entity class.
+12\. Implement the following REST API operations:
 
-* Annotate the class with `@Entity`.
-* Define the required fields.
-* Annotate the primary key with `@Id`.
-* Use `@GeneratedValue` for automatic ID generation.
-* Create getters and setters for all fields.
+- **POST&#x20;**`/students` – Add a new student.
+- **GET&#x20;**`/students` – Retrieve all students.
+- **GET&#x20;**`/students/{id}` – Retrieve a student by ID.
+- **PUT&#x20;**`/students/{id}` – Update student details.
+- **DELETE&#x20;**`/students/{id}` – Delete a student by ID.
 
-### Step 4: Create StudentRepository
+13\. Run the Spring Boot application and verify that it starts successfully.
 
-Create a repository interface that extends:
+14\. Open Postman and test all the CRUD operations using the corresponding HTTP methods and URLs.
 
-```java
-JpaRepository<Student, Long>
-```
+15\. Verify the inserted, retrieved, updated, and deleted student records in the database.
 
-`JpaRepository` provides built-in methods for performing CRUD operations.
+16\. Stop the application.
 
-### Step 5: Create StudentController
-
-Create a REST Controller using the `@RestController` annotation.
-
-Map the controller to:
-
-```text
-/students
-```
-
-Implement the following HTTP methods:
-
-| HTTP Method | Endpoint         | Operation         |
-| ----------- | ---------------- | ----------------- |
-| `POST`      | `/students`      | Add a student     |
-| `GET`       | `/students`      | Get all students  |
-| `GET`       | `/students/{id}` | Get student by ID |
-| `PUT`       | `/students/{id}` | Update student    |
-| `DELETE`    | `/students/{id}` | Delete student    |
-
-### Step 6: Run the Application
-
-Run the Spring Boot application from the IDE or using Maven:
-
-```bash
-mvn spring-boot:run
-```
-
-### Step 7: Test the CRUD Operations
-
-Use Postman or another REST API client to test the Create, Read, Update, and Delete operations.
-
----
+17\. End the process.
 
 # PROGRAM CODE
 
